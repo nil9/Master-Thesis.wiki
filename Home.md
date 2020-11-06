@@ -1,4 +1,4 @@
-Neural Recommender System
+# Neural Recommender System
 
 ## In this thesis we have used XML Parser, knowledge graph embedding algorithms (Pyke and Conex) and a LSTM model.
 
