@@ -4,7 +4,7 @@ In this thesis, we have used XML Parser, knowledge graph embedding algorithms (P
 
 TA2RDF/TA2RDF contains all the files necessary to do XML Parsing.
 
-Pyke-KGE_Modified constants Pyke implementations as well as the LSTM, Cosine similarity, Evaluation implementations. Pyke is developed by Dice group of Paderborn University can be found at [Pyke](https://github.com/dice-group/PYKE). We have used Pyke in this thesis.
+Pyke-KGE_Modified contains Pyke implementations as well as the LSTM, Cosine similarity, Evaluation implementations. Pyke is developed by Dice group of Paderborn University can be found at [Pyke](https://github.com/dice-group/PYKE). We have used Pyke in this thesis.
 
 The description of the files inside the Pyke-KGE_Modified folder is provided according to their sequence as follows:
 
@@ -28,3 +28,16 @@ The description of the files inside the Pyke-KGE_Modified folder is provided acc
 10. Pyke_Vector_Evaluation:  It is part of the evaluation section where cosine similarity is calculated between a list of 15 items and the list of all items present within 100 transactions. Then arithmetic means and standard deviations are calculated for each set of cosine calculations.
 
 11. environment.yml,execute.py, helpert_classes.py, requirements.txt all come along with Pyke's original implementation
+
+ConEx contains all the implementations related to ConEx algorithm. ConEx is developed by Dice group of Paderborn University can be found at: [ConEx](https://github.com/conex-kge/ConEx/). We have used ConEx in this thesis.
+
+
+The installation details of Pyke and Conex can be found at its respective pages.
+
+To get everything up and running follow this step:
+
+
+
+`git clone https://github.com/nil9/Master-Thesis`
+
+
