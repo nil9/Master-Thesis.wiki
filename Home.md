@@ -1,13 +1,13 @@
 # Neural Recommender System
 
-## In this thesis we have used XML Parser, knowledge graph embedding algorithms (Pyke and Conex) and a LSTM model.
+### ## In this thesis we have used XML Parser, knowledge graph embedding algorithms (Pyke and Conex) and a LSTM model.
 
 
-## TA2RDF/TA2RDF contains all the files necessary to do XML Parsing.
+### ## TA2RDF/TA2RDF contains all the files necessary to do XML Parsing.
 
-## Pyke-KGE_Modified constants Pyke implementations as well as the LSTM,Cosine similarity, Evaluation implementations. Pyke is developed by Dice group of Paderborn University can be found at: [Pyke](https://github.com/dice-group/PYKE). We have used Pyke in this thesis.
+### ## Pyke-KGE_Modified constants Pyke implementations as well as the LSTM,Cosine similarity, Evaluation implementations. Pyke is developed by Dice group of Paderborn University can be found at: [Pyke](https://github.com/dice-group/PYKE). We have used Pyke in this thesis.
 
-## The description of the files inside Pyke-KGE_Modified folder is provided according to their sequence as follows:
+### ## The description of the files inside Pyke-KGE_Modified folder is provided according to their sequence as follows:
 
 1. Arithmetic mean of our approach: It is part of evaluation section where cosine similarity is calculated between a list of 100 predictions from LSTM and the list of all item embedding. Then arithmetic mean is calculated for each set of cosine calculations.
 
