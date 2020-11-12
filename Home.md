@@ -60,3 +60,14 @@ To get Conex up and running follow the instructions at [ConEx](https://github.co
 
 The LSTM, cosine similarity and all the evaluations are developed inside Pyke environment. Therefore, Pyke environment needs to install to use the neural network implementations.  
 
+To generate the embeddings from Pyke
+
+`run PYKE_DBpedia_Original.ipynb`
+
+To generate the embeddings from Conex
+
+`run reproduce_reported_results_UMLS.py`
+
+Plese run the following files in the given order to generate the final learning ratio
+
+`Item_embeddings.ipynb -> LSTM Learning.ipynb -> Improved_Cosine_For_VM.ipynb`
