@@ -52,5 +52,11 @@ Then
 
 `double click .exe file`
 
-Next, we use knowledge graph embedding algorithms. To get Pyke up and running follow the instructions at [Pyke](https://github.com/dice-group/PYKE).
+Next, we use knowledge graph embedding algorithms. 
+
+To get Pyke up and running follow the instructions at [Pyke](https://github.com/dice-group/PYKE).
+
+To get Conex up and running follow the instructions at [ConEx](https://github.com/conex-kge/ConEx/).
+
+The LSTM, cosine similarity and all the evaluations are developed inside Pyke environment. Therefore, Pyke environment needs to install to use the neural network implementations.  
 
