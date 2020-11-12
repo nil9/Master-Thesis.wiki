@@ -52,5 +52,5 @@ Then
 
 `double click .exe file`
 
-Next, we use knowledge graph embedding algorithms
+Next, we use knowledge graph embedding algorithms. To get Pyke up and running follow the instructions at [Pyke](https://github.com/dice-group/PYKE).
 
