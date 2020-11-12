@@ -1,7 +1,7 @@
 # Neural Recommender System
 
 
-![Workflow Diagram](https://github.com/nil9/Master-Thesis/blob/master/Work%20Flow.png)
+
 
                        Fig. 1: Proposed approach workflow
 
