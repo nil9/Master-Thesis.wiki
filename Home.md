@@ -1,4 +1,4 @@
-# Neural Recommender System
+# A Neural Recommender System for Basket Items
 
 ![Workflow Diagram](https://github.com/nil9/Master-Thesis/blob/master/workflow.PNG)
 
