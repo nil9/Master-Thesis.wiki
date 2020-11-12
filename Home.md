@@ -1,5 +1,11 @@
 # Neural Recommender System
 
+
+![Workflow Diagram](https://github.com/nil9/Master-Thesis/blob/master/Work%20Flow.png)
+
+                       Fig. 1: Proposed approach workflow
+
+
 In this thesis, we have used XML Parser, knowledge graph embedding algorithms (Pyke and Conex) and a LSTM model.
 
 TA2RDF/TA2RDF contains all the files necessary to do XML Parsing.
@@ -34,10 +40,17 @@ ConEx contains all the implementations related to ConEx algorithm. ConEx is deve
 
 The installation details of Pyke and Conex can be found at its respective pages.
 
-To get everything up and running follow this step:
 
 
+To get everything up and running follow these steps:
+
+As the diagram shows, the first step of this project is XML parsing. To run the TA2RDF/TA2RDF, please do
 
 `git clone https://github.com/nil9/Master-Thesis`
 
+Then 
+
+`double click .exe file`
+
+Next, we use knowledge graph embedding algorithms
 
