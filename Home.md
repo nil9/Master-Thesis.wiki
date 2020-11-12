@@ -68,6 +68,11 @@ To generate the embeddings from Conex
 
 `run reproduce_reported_results_UMLS.py`
 
-Plese run the following files in the given order to generate the final learning ratio
+Please run the following files in the given order to generate the final learning ratio
 
 `Item_embeddings.ipynb -> LSTM Learning.ipynb -> Improved_Cosine_For_VM.ipynb`
+
+To reproduce results from the baseline algorithm, after the Pyke/ Conex step
+
+`run BaseLine_Algorithm.ipynb`
+
